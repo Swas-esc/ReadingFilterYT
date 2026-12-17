@@ -6,11 +6,19 @@ A Chrome extension (Manifest V3) for YouTube that combines a customizable warm r
 
 ## Demo
 
-### Warm Reading Light Filter
+### 1. Warm Reading Light Filter
 
+Demonstration of the customizable warm reading light
+filter, including its adjustable warmth and opacity controls.
 
-### Timestamped Notes Panel & Edit Modal
+https://github.com/user-attachments/assets/4fdacaff-536d-4ffe-b207-56d64d9027ab
 
+### 2. Timestamped Notes Panel
+
+Demonstration of the timestamped study notes sidebar
+and its editing functionality.
+
+https://github.com/user-attachments/assets/10d7bec6-507a-4927-a433-4d959c70a83a
 
 ---
 
