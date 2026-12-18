@@ -11,14 +11,16 @@ A Chrome extension (Manifest V3) for YouTube that combines a customizable warm r
 Demonstration of the customizable warm reading light
 filter, including its adjustable warmth and opacity controls.
 
-https://github.com/user-attachments/assets/4fdacaff-536d-4ffe-b207-56d64d9027ab
+![yellowFilter](https://github.com/user-attachments/assets/99862cfd-1109-4281-aba9-fe92f06e3624)
+
 
 ### 2. Timestamped Notes Panel
 
 Demonstration of the timestamped study notes sidebar
 and its editing functionality.
 
-https://github.com/user-attachments/assets/10d7bec6-507a-4927-a433-4d959c70a83a
+![notesPanel](https://github.com/user-attachments/assets/2a226edc-040f-4a8c-b249-c4b1a3b6827d)
+
 
 ---
 
