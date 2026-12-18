@@ -94,7 +94,7 @@ READINGFILTERYT/
 
 1. Clone this repository (or download and extract the ZIP):
    ```bash
-   git clone [https://github.com/Swas-esc/ReadingFilterYT.git](https://github.com/Swas-esc/ReadingFilterYT.git)
+   git clone https://github.com/Swas-esc/ReadingFilterYT.git
    ```
 2. Open Google Chrome and navigate to:
    ```text
