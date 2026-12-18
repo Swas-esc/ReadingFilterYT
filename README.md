@@ -106,14 +106,6 @@ READINGFILTERYT/
 
 ---
 
-
-## Known Limitations & Roadmap
-
-- **Note Persistence:** Saved notes (`videoNotes`) are currently stored in memory only, so refreshing or closing the YouTube tab clears them. Planned improvement: persist notes per video ID using `chrome.storage.local`.
-- **Visual Previews:** Add UI screenshots or a short demo GIF under an `assets/` folder.
-
----
-
 ## License
 
 This project is licensed under the **MIT License**.
